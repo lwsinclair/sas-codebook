@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_codebook_histbox",
+  "source_file": "Macros/cb_makerow.sas",
+  "source_blob_sha": "76b70f69cbac5d6c356794fa274de23de128b038",
+  "source_commit": "547d6419784942847a069738df89292ddc825375",
+  "tier": "real_data",
+  "notes": "Codebook continuous graphic: PROC TEMPLATE GTL histogram-over-boxplot lattice rendered with SGRENDER on a bundled CARS-style sample (cosmetic outlier SYMBOLCHAR glyph omitted)."
+}

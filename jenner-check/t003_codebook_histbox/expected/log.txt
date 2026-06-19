@@ -1,0 +1,19 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA examples_cars
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote examples_cars (25 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TEMPLATE 1 template(s)
+
+NOTE: STATGRAPH template 'hist' has been stored.
+NOTE: PROC SGRENDER data=examples_cars template=hist
+
+NOTE: PROC SGRENDER output written to: ./ods_output/hist.svg

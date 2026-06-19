@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_codebook_freqall",
+  "source_file": "Macros/cb_calcstats.sas",
+  "source_blob_sha": "7eeaa4d81727a1818577d0c342b5e95ee7357282",
+  "source_commit": "547d6419784942847a069738df89292ddc825375",
+  "tier": "real_data",
+  "notes": "Codebook 'freqall' case: PROC SQL group-by counts/percents per ORIGIN level, PROC SORT by descending frequency, retain-concatenation into a freqall text string."
+}

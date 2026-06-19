@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_codebook_alttext_plot",
+  "source_file": "Macros/cb_alttext.sas",
+  "source_blob_sha": "6b7c752de99283137e81a9d83e5336c61f2ca623",
+  "source_commit": "547d6419784942847a069738df89292ddc825375",
+  "tier": "real_data",
+  "notes": "Codebook placeholder panel (cb_alttext): borderless SGPLOT MARKERCHAR scatter printing two lines of explanatory text."
+}

@@ -1,0 +1,44 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA examples_cars
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote examples_cars (25 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table cb_owf1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=cb_owf1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 3 rows from cb_owf1.
+NOTE: Wrote cb_owf1 (3 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA cb_owf2
+
+
+NOTE: Read 3 rows from cb_owf1.
+NOTE: Wrote cb_owf2 (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cb_owf3
+
+
+NOTE: Read 3 rows from cb_owf2.
+NOTE: Wrote cb_owf3 (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE- freqall = [Asia (11, 44.0%), Europe (8, 32.0%), USA (6, 24.0%)]
+NOTE: Option TITLE changed to Codebook freqall: ORIGIN value distribution.
+NOTE: PROC PRINT data=cb_owf2
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables

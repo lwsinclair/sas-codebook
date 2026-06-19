@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_codebook_continuous",
+  "source_file": "Macros/cb_calcstats.sas",
+  "source_blob_sha": "7eeaa4d81727a1818577d0c342b5e95ee7357282",
+  "source_commit": "547d6419784942847a069738df89292ddc825375",
+  "tier": "real_data",
+  "notes": "Codebook 'means' case: PROC MEANS mean/stddev/min/q1/median/q3/max on a bundled CARS-style sample, then assembles the stats1/stats2 strip-text lines. ODS Summary captured via OUTPUT OUT=."
+}
